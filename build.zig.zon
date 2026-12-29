@@ -1,0 +1,17 @@
+.{
+    .name = .smthrs_ui_badge,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0x8689884a3065b4dd,
+    .dependencies = .{
+        .smthrs_ui_status = .{
+            .url = "https://github.com/smithersai/smthrs-ui-status-zig/archive/fac06013e05de4b5e2ad33826d79de8bcd13c054.tar.gz",
+            .hash = "smthrs_ui_status-0.1.0-s0k9pWKnAACTo8VuejlNiGKE--sUdA4mC4ivfka8PgMW",
+        },
+        .cva = .{
+            .url = "https://github.com/smithersai/class-variance-authority-zig/archive/ffa168c9f9eb138258f2eb04cf439ab22ddd374c.tar.gz",
+            .hash = "cva-0.1.0-bbaqrApdAAARKzLZu1-T0JqmIjvROYq8slW4-BbST6I7",
+        },
+    },
+    .paths = .{ "build.zig", "build.zig.zon", "src", "tests", "LICENSE", "README.md", "CHANGELOG.md" },
+}

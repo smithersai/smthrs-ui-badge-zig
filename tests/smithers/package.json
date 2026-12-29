@@ -1,0 +1,12 @@
+{
+  "name": "smithers-badge-oracle",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "class-variance-authority": "0.7.1",
+    "esbuild": "0.28.2",
+    "radix-ui": "1.9.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
